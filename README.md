@@ -1,4 +1,4 @@
-# GreasyCratez Clangz 0.1.0
+# GreasyCratez Clangz 0.1.1
 
 ![Clangz](docs/screenshots/clangz.png)
 
@@ -6,7 +6,7 @@ A duophonic semi-modular synthesizer for MPC standalones: four oscillators that 
 morphs from low-pass to band-pass to high-pass, and a patch matrix with menus in place of cables.
 Modelled on a 1970s American suitcase synthesizer. Original code and art; not affiliated with or endorsed by anyone.
 
-**Status: 0.1.0, tested on an MPC Key 61 (MPC OS 3.11.0.12).** Not tried on other MPC models. Nobody has compared it
+**Status: 0.1.1, tested on an MPC Key 61 (MPC OS 3.11.0.12).** Not tried on other MPC models. Nobody has compared it
 with the original, so nothing here says it sounds like it.
 
 ## Install
@@ -56,6 +56,7 @@ programs, `python tests/test.py` measures the engine.
 
 ## Changes
 
+- 0.1.1: factory preset volumes evened out, so this plugin matches the other GreasyCratez instruments. Saved projects keep their volume. Tested on the MPC Key 61 (MPC OS 3.11.0.12).
 - 0.1.0: first public release.
 
 ## Contact
